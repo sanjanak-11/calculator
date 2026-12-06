@@ -1,4 +1,6 @@
 # Ex.No:06 JavaScript Calculator
+## NAME: Sanjana K
+## REF NO: 26017307
 ## Date:06-12-2026
 ## AIM
 
